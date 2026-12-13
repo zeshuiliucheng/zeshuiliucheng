@@ -1,16 +1,69 @@
-## Hi there 👋
 
-<!--
-**zeshuiliucheng/zeshuiliucheng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Hi, I'm [Your Name] 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Geospatial AI | Remote Sensing | 3D Vision | Python
+
+Exploring the intersection of Geospatial Science,
+Artificial Intelligence and 3D Spatial Computing.
+
+[GitHub](https://github.com/) · [Email](mailto:your@email.com)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Graduate student in Geomatics Engineering
+- 🌍 Interested in GIS, Remote Sensing and GeoAI
+- 🛰️ Exploring DEM/DSM generation and multi-source data fusion
+- 🧊 Interested in 3D Reconstruction, Point Clouds and 3DGS
+- 🤖 Learning Robotics, ROS 2 and Path Planning
+- 📈 Exploring Quantitative Finance and Machine Learning
+
+## 🔬 Research Interests
+
+- Digital Elevation Models (DEM/DSM/DTM)
+- Remote Sensing & Geospatial Deep Learning
+- Multi-source Data Fusion
+- 3D Reconstruction & Spatial Intelligence
+- Computer Vision & Robotics
+
+## 🛠️ Tech Stack
+
+**Languages & Frameworks**
+
+Python · C++ · PyTorch · NumPy · Pandas
+
+**Geospatial**
+
+QGIS · GDAL · Rasterio · GeoPandas
+
+**3D Vision**
+
+Open3D · COLMAP · 3D Gaussian Splatting
+
+**Tools**
+
+Git · GitHub · VS Code · Linux · Docker
+
+## 🚀 Featured Projects
+
+Coming soon...
+
+## 📚 Currently Exploring
+
+- Multi-source DEM Fusion
+- AI-based 3D Reconstruction
+- ROS 2 & Autonomous Navigation
+- Quantitative Trading Systems
+
+---
+
+<div align="center">
+
+*Always learning, building and exploring.*
+
+</div>
